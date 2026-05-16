@@ -1,0 +1,18 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+
+const SectionHeader = ({ title, badge = "" }) => {
+  return (
+    <motion.div 
+      initial={{ opacity: 0, x: -20 }}
+      animate={{ opacity: 1, x: 0 }}
+      transition={{ duration: 0.5 }}
+      className="section-header"
+    >
+      <span>{title}</span>
+      {badge && <span className="badge">{badge}</span>}
+    </motion.div>
+  );
+};
+
+export default SectionHeader;
